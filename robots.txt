@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://theablazeinchristband.netlify.app/sitemap.xml
+Sitemap: https://theablazeinchristband.vercel.app/sitemap.xml

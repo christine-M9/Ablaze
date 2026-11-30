@@ -1,0 +1,2 @@
+# Netlify only: send old visitors to the new Vercel site
+/*  https://theablazeinchristband.vercel.app/:splat  301!
